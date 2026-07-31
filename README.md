@@ -72,3 +72,13 @@ v1.0（2026-05-12）— 初版
 ## 授權
 
 MIT
+
+---
+
+## 維護者
+
+江昱德（Jiang Yude）<br>
+隱性知識提煉師<br>
+AI 知識架構師
+
+[知識官網](https://jiangyude.com/) · [Threads](https://www.threads.com/@jiang_yude_coach)
